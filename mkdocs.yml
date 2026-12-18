@@ -81,3 +81,4 @@ nav:
     - 关于本章: algorithm/algmain.md
     - MST 最小生成树: algorithm/mst.md
     - Short Path 最短路: algorithm/shortpath.md
+    - DSU 并查集: algorithm/dsu.md
